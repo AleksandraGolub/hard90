@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:05:55+02:00",
+ "updated": "2026-12-25T12:05:55+02:00",
  "source": "whoop",
  "days": {
   "2026-10-26": {
@@ -683,7 +683,7 @@
    "steps_goal": 8000,
    "steps_done": true,
    "steps_date": "2026-12-24",
-   "steps_live": 2413,
+   "steps_live": 3116,
    "steps_live_since": "00:22",
    "walk_min": 0,
    "walk_done": false,
